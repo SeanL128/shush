@@ -4,9 +4,9 @@
   "version": "0.1.3",
   "author": {
     "name": "Sean Lindsay",
-    "url": "https://seanlindsay.xyz"
+    "url": "https://seanlindsay.dev"
   },
-  "homepage": "https://seanlindsay.xyz/shush",
+  "homepage": "https://seanlindsay.dev/shush",
   "license": "MIT",
   "keywords": ["verbosity", "concise", "output", "tokens", "prose"]
 }
