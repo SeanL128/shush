@@ -4,7 +4,7 @@
 
 **A Claude Code plugin that turns down a model's verbosity by cutting which sentences exist rather than compressing the grammar they are written in.**
 
-![version](https://img.shields.io/badge/version-0.1.0-blue?style=flat-square) ![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+![version](https://img.shields.io/badge/version-0.1.3-blue?style=flat-square) ![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
 [Learn more →](https://seanlindsay.dev/shush) · [Install](#quick-start) · [Roadmap](#roadmap)
 
