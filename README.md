@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="shush" width="440" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" alt="shush" width="440" />
+</picture>
 
 **A Claude Code plugin that turns down a model's verbosity by cutting which sentences exist rather than compressing the grammar they are written in.**
 
